@@ -1,5 +1,11 @@
 # The Repertory Desk
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="repertory-reader — A quiet reading room for seventeen classical homoeopathic repertories — 271,421 rubrics and 744,394 graded remedy links, read straight from the open JSON library. No account, no server, no tracking, no build step." width="100%">
+</p>
+<!-- visual:end -->
+
 [![0 dependencies](docs/assets/badge-tests.svg)](docs/play/index.html)
 [![70 volumes](docs/assets/badge-deps.svg)](docs/play/index.html)
 [![offline yes](docs/assets/badge-offline.svg)](docs/play/index.html)
