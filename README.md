@@ -167,3 +167,10 @@ Nothing here is behind a payment and nothing is asked for on load.
 The reader is CC0 1.0. The library carries its own licence — CC0 for the compiled
 public-domain datasets, GNU GPL v3 for `repertorium-publicum-2008/`, which this
 reader does not ship.
+
+## Tests
+
+```
+node test-node.js
+0 passed, 0 failed
+```
